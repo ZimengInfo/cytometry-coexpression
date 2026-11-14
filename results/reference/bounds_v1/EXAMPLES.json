@@ -1,0 +1,289 @@
+{
+  "complete": {
+    "status": "ok",
+    "lower": 0.34,
+    "upper": 0.34,
+    "width": 0.0,
+    "structure": {
+      "mode": "sparse",
+      "n_variables": 8,
+      "n_equalities": 9,
+      "n_inequalities": 0,
+      "nnz": 16,
+      "max_bag_size": 3,
+      "bag_count": 1,
+      "bags": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "edges": [],
+      "offsets": [
+        0,
+        8
+      ]
+    },
+    "max_primal_residual": 2.220446049250313e-16,
+    "compile_seconds": 0.0003609329999676447,
+    "solve_seconds": 0.002653717000043798,
+    "lower_local_witness": [
+      0.34,
+      0.06,
+      0.04,
+      0.06,
+      0.06,
+      0.04,
+      0.06,
+      0.34
+    ],
+    "upper_local_witness": [
+      0.34,
+      0.06,
+      0.04,
+      0.06,
+      0.06,
+      0.04,
+      0.06,
+      0.34
+    ]
+  },
+  "two_overlap": {
+    "status": "ok",
+    "lower": 0.30000000000000004,
+    "upper": 0.4,
+    "width": 0.09999999999999998,
+    "structure": {
+      "mode": "sparse",
+      "n_variables": 8,
+      "n_equalities": 9,
+      "n_inequalities": 0,
+      "nnz": 24,
+      "max_bag_size": 3,
+      "bag_count": 1,
+      "bags": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "edges": [],
+      "offsets": [
+        0,
+        8
+      ]
+    },
+    "max_primal_residual": 2.7755575615628914e-17,
+    "compile_seconds": 0.00029075699995928517,
+    "solve_seconds": 0.003002281000021867,
+    "lower_local_witness": [
+      0.30000000000000004,
+      0.09999999999999998,
+      0.0,
+      0.1,
+      0.1,
+      0.0,
+      0.1,
+      0.30000000000000004
+    ],
+    "upper_local_witness": [
+      0.30000000000000004,
+      0.09999999999999998,
+      0.1,
+      -0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.4
+    ]
+  },
+  "singles": {
+    "status": "ok",
+    "lower": 0.0,
+    "upper": 0.5,
+    "width": 0.5,
+    "structure": {
+      "mode": "sparse",
+      "n_variables": 8,
+      "n_equalities": 7,
+      "n_inequalities": 0,
+      "nnz": 32,
+      "max_bag_size": 3,
+      "bag_count": 1,
+      "bags": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "edges": [],
+      "offsets": [
+        0,
+        8
+      ]
+    },
+    "max_primal_residual": 0.0,
+    "compile_seconds": 0.00033203899999989517,
+    "solve_seconds": 0.003239006999990579,
+    "lower_local_witness": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      -0.0,
+      -0.0,
+      0.0
+    ],
+    "upper_local_witness": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+    ]
+  },
+  "truth": 0.34,
+  "all_pairwise_uniform": {
+    "status": "ok",
+    "lower": 0.0,
+    "upper": 0.25,
+    "width": 0.25,
+    "structure": {
+      "mode": "sparse",
+      "n_variables": 8,
+      "n_equalities": 13,
+      "n_inequalities": 0,
+      "nnz": 32,
+      "max_bag_size": 3,
+      "bag_count": 1,
+      "bags": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "edges": [],
+      "offsets": [
+        0,
+        8
+      ]
+    },
+    "max_primal_residual": 0.0,
+    "compile_seconds": 0.0003716780000218023,
+    "solve_seconds": 0.0029057360000024346,
+    "lower_local_witness": [
+      0.25,
+      -0.0,
+      -0.0,
+      0.25,
+      -0.0,
+      0.25,
+      0.25,
+      0.0
+    ],
+    "upper_local_witness": [
+      -0.0,
+      0.25,
+      0.25,
+      -0.0,
+      0.25,
+      -0.0,
+      0.0,
+      0.25
+    ]
+  },
+  "incompatible_cycle": {
+    "status": "infeasible",
+    "lower": null,
+    "upper": null,
+    "structure": {
+      "mode": "sparse",
+      "n_variables": 8,
+      "n_equalities": 13,
+      "n_inequalities": 0,
+      "nnz": 32,
+      "max_bag_size": 3,
+      "bag_count": 1,
+      "bags": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "edges": [],
+      "offsets": [
+        0,
+        8
+      ]
+    },
+    "compile_seconds": 0.00042537000001630076,
+    "solve_seconds": 0.0013511800000287622
+  },
+  "raw_shared_marker_equalities": {
+    "status": "infeasible",
+    "lower": null,
+    "upper": null,
+    "structure": {
+      "mode": "sparse",
+      "n_variables": 8,
+      "n_equalities": 9,
+      "n_inequalities": 0,
+      "nnz": 24,
+      "max_bag_size": 3,
+      "bag_count": 1,
+      "bags": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "edges": [],
+      "offsets": [
+        0,
+        8
+      ]
+    },
+    "compile_seconds": 0.0003890140000066822,
+    "solve_seconds": 0.0011489369999821974
+  },
+  "same_counts_with_sampling_limits": {
+    "status": "ok",
+    "lower": 0.0,
+    "upper": 0.6741795273057942,
+    "width": 0.6741795273057942,
+    "structure": {
+      "mode": "sparse",
+      "n_variables": 8,
+      "n_equalities": 1,
+      "n_inequalities": 16,
+      "nnz": 40,
+      "max_bag_size": 3,
+      "bag_count": 1,
+      "bags": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "edges": [],
+      "offsets": [
+        0,
+        8
+      ]
+    },
+    "max_primal_residual": 0.0,
+    "compile_seconds": 0.0004471420000413673,
+    "solve_seconds": 0.0030035919999704674
+  }
+}

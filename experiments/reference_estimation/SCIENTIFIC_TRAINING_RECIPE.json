@@ -1,0 +1,94 @@
+{
+  "schema": "scientific_cytovi_recipe_v1",
+  "purpose": "scientific_acquisition_feasibility",
+  "created_utc": "2026-10-26T04:27:08.135971+00:00",
+  "selection_basis": "Fixed bounded optimization policy, unchanged architecture; no pilot query outcomes inspected",
+  "max_epochs": 500,
+  "kl_warmup_epochs": 100,
+  "early_stop_start_epoch": 100,
+  "patience": 50,
+  "min_delta": 0.0001,
+  "learning_rate": 0.001,
+  "batch_size": 1024,
+  "validation_fraction": 0.1,
+  "validation_batch_size": 1024,
+  "accelerator": "gpu",
+  "resolved_optimizer": {
+    "name": "Adam", "weight_decay": 0.000001, "eps": 0.01, "betas": [0.9, 0.999],
+    "amsgrad": false, "reduce_lr_on_plateau": false, "compile": false,
+    "min_kl_weight": 0.0, "max_kl_weight": 1.0,
+    "provenance": "Installed scvi-tools1.4.2 TrainingPlan and torch2.11.0 defaults; exact package identities locked"
+  },
+  "model_kwargs": {
+    "n_hidden": 128,
+    "n_latent": 10,
+    "n_layers": 1,
+    "dropout_rate": 0.1,
+    "protein_likelihood": "normal",
+    "latent_distribution": "normal",
+    "encode_backbone_only": true,
+    "encoder_marker_list": [
+      "CD45",
+      "CD3",
+      "CD14",
+      "CD4",
+      "CD8",
+      "CCR7",
+      "CD45RA"
+    ],
+    "prior_mixture": true,
+    "prior_mixture_k": 10,
+    "log_variational": false,
+    "encode_covariates": false,
+    "use_batch_norm": "both",
+    "use_layer_norm": "none"
+  },
+  "training_objective": "Unchanged CytoVI per-row masked observation NLL plus linearly warmed KL; uniform training-row weight, not equal-role reweighting",
+  "role_split": "10 percent validation within each of the 17 source acquisitions and separately U and V; fixed disjoint indices; Q excluded",
+  "validation_monitor": "Equal mean of source/U/V means of (masked NLL + full-weight KL) divided by each role observed feature count (9,8,8)",
+  "validation_randomness": "Fixed per-acquisition validation seed; common random numbers under forked Torch RNG, independent of training RNG state",
+  "stopping": "Only epochs with zero-based epoch>=100 and actual training KL weight=1 can select or stop; patience50 eligible nonimproving epochs, min_delta1e-4",
+  "checkpoint": "Restore the best eligible observed-validation weights, not final epoch weights; exact state comparison after restore",
+  "stability_window": 20,
+  "stability_range_threshold": 0.1,
+  "stability_notice": "Descriptive terminal validation range flag; no exclusions, retries or query-based selection",
+  "sampler": {
+    "blocks": 2,
+    "draws_per_block": 256,
+    "total_joint_draws": 512,
+    "batch_size": 256,
+    "readout": "Paired observation-level U/V draws at the same sample index; original assay scale",
+    "mcse": "Sample SD across 512 draw-level query frequencies divided by sqrt(512), conditional on fitted model",
+    "mc_instability_block_frequency_difference_pp": 0.1,
+    "no_MC_or_donor_confidence_interval": true
+  },
+  "seeds": {
+    "01B_002": {
+      "fit": 975535998,
+      "validation": 3791356619,
+      "split": 3925692941,
+      "predict_block_0": 2471500609,
+      "predict_block_1": 2765328724,
+      "baseline": 3381447515
+    },
+    "12B_012": {
+      "fit": 1951698805,
+      "validation": 3469123296,
+      "split": 3909983080,
+      "predict_block_0": 2301062892,
+      "predict_block_1": 3447779936,
+      "baseline": 1751861295
+    },
+    "24B_023": {
+      "fit": 1207188375,
+      "validation": 2204428402,
+      "split": 1145066790,
+      "predict_block_0": 3913407011,
+      "predict_block_1": 1198812724,
+      "baseline": 2117366347
+    }
+  },
+  "failure_policy": "Retain capped/unstable/failing models and all baseline outcomes; no new seeds, tuning or engineering-cap fallback",
+  "architecture_search": false,
+  "query_outcome_selection": false
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "source_stratified_panel_bound_extension_v2",
+  "created_utc": "2026-11-02T02:22:10.316527+00:00",
+  "status": "fixed_before_new_target_label_evaluation",
+  "design_status": "development extension of already-exposed acquisitions",
+  "targets": [
+    "01B_002",
+    "12B_012",
+    "24B_023"
+  ],
+  "input_archive": "public_acquisition_pilot_v1.zip",
+  "reference": "same 102000 source events; three targets excluded; donor linkage unresolved",
+  "query": "KLRG1 > 1.2863946557044983 AND TIGIT > 0.7677052021026611",
+  "estimand": "whole historical Q-frame frequency; NOT original acquisition or original new-patient endpoint",
+  "common_markers": [
+    "CD45",
+    "CD3",
+    "CD14",
+    "CD4",
+    "CD8",
+    "CCR7",
+    "CD45RA"
+  ],
+  "source_tree": {
+    "class_target": "2*U+V",
+    "criterion": "entropy",
+    "max_depth": 6,
+    "min_samples_leaf": 500,
+    "random_state": 20261102
+  },
+  "partitions": [
+    "unstratified",
+    "source_CD45_quartiles",
+    "source_tree_depth2",
+    "source_tree_depth4",
+    "source_tree_depth6"
+  ],
+  "confidence_allocation": "alpha=.05 split equally over positive U/V counts at all nonempty cells of ALL five fixed partitions; fixed known backbone counts may set M before target marker disclosure",
+  "primary_bound": "intersect all observed count limits and exact full-frame backbone contingency; calculate continuous sharp LP bounds for this region",
+  "cumulative_diagnostic": "same fixed family alpha budget; add partition constraints in listed order; never drop earlier constraints",
+  "masks": 30,
+  "mask_seed": 2026110201,
+  "split": {
+    "U": 0.4,
+    "V": 0.4,
+    "neither": 0.2
+  },
+  "comparators": [
+    "each partition alone with same global alpha allocation",
+    "direct_joint_first40pct_exact_hypergeom",
+    "leaf_conditional_independence",
+    "constant_reference_odds",
+    "leaf_reference_odds",
+    "direct_source_joint"
+  ],
+  "point_readouts": "Jeffreys target positive margins (k+.5)/(n+1); fixed source .5 per four-state cell; no target joint fitting",
+  "direct_joint_cost_note": "same number of query-marker values as split40/40, not equal physical assay cost",
+  "new_target_tuning": false,
+  "new_neural_fits": false,
+  "new_FCS_or_clinical_access": false,
+  "evaluate": [
+    "coverage",
+    "width",
+    "exact_marginal_identification_width",
+    "point_error",
+    "point_inside_interval",
+    "LP_residuals",
+    "analytical_parity",
+    "nested_monotonicity"
+  ],
+  "selection": "no partition chosen based on evaluator accuracy; all partitions and every adverse case reported",
+  "failure_policy": "retain failures; do not widen after truth access; empty set has no valid interval"
+}

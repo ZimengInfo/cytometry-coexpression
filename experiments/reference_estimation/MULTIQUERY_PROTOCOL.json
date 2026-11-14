@@ -1,0 +1,263 @@
+{
+  "schema": "bounded_acquisition_multiquery_development_v1",
+  "created_utc": "2026-10-27T03:46:19.472799+00:00",
+  "status": "frozen_before_new_model_fits_and_query_scores",
+  "identity_unit": "acquisition",
+  "patient_id": null,
+  "donor_linkage": "unknown",
+  "patient_held_out": false,
+  "targets": [
+    "01B_002",
+    "12B_012",
+    "24B_023"
+  ],
+  "backbone": [
+    "CD45",
+    "CD3",
+    "CD14",
+    "CD4",
+    "CD8",
+    "CCR7",
+    "CD45RA"
+  ],
+  "pairs": {
+    "KLRG1_TIGIT": [
+      "KLRG1",
+      "TIGIT"
+    ],
+    "CD57_CD28": [
+      "CD57",
+      "CD28"
+    ],
+    "CD27_TIM3": [
+      "CD27",
+      "TIM-3"
+    ]
+  },
+  "quantiles": [
+    0.5,
+    0.75
+  ],
+  "mask": 0,
+  "role_identities": "exact accepted mask0 40/40/20 U/V/Q, not resampled",
+  "reference_events": 102000,
+  "reference_acquisitions": [
+    "02B_003",
+    "04B_005",
+    "05B_006",
+    "07B_007",
+    "08B_008",
+    "09B_009",
+    "10B_010",
+    "11B_011",
+    "15B_014",
+    "16B_015",
+    "17B_016",
+    "18B_017",
+    "19B_018",
+    "20B_019",
+    "21B_020",
+    "22B_021",
+    "23B_022"
+  ],
+  "reference_row_index_sha256": "8a18eb6a3d18f83c88b844c8a26696c633b3786a2a33afa863d7bc8cc55177b3",
+  "reference_event_identity_sha256": "c12d6cc79f6168fad5b0b898e4c2002f5f1ab164854af22b27a929e04b25e714",
+  "source_thresholds": {
+    "KLRG1_TIGIT": {
+      "0.5": [
+        1.2863946557044983,
+        0.7677052021026611
+      ],
+      "0.75": [
+        2.9532365798950195,
+        2.2629724740982056
+      ]
+    },
+    "CD57_CD28": {
+      "0.5": [
+        0.5999755859375,
+        2.6254827976226807
+      ],
+      "0.75": [
+        3.1515429615974426,
+        3.1280792951583862
+      ]
+    },
+    "CD27_TIM3": {
+      "0.5": [
+        3.73126220703125,
+        0.4994035065174103
+      ],
+      "0.75": [
+        4.444586753845215,
+        0.8876849114894867
+      ]
+    }
+  },
+  "threshold_rule": "NumPy linear quantiles on same accepted reference rows, strict >; stored assay scale unchanged",
+  "context_count": 18,
+  "methods": [
+    "global_independence",
+    "conditional_independence",
+    "source_joint",
+    "constant_reference_odds",
+    "marginally_constrained_reference",
+    "frechet_midpoint",
+    "frechet_upper",
+    "knn_joint_reference_generic",
+    "knn_association_projection_generic",
+    "cytovi",
+    "cytovi_smoothed",
+    "cytovi_marginal_consistency"
+  ],
+  "expected_primary_records": 216,
+  "maximum_new_neural_fits": 6,
+  "reuse_old_neural_pair": true,
+  "new_draws_for_old_pair": false,
+  "seed_derivation": "int.from_bytes(SHA256(pipe-joined public_multiquery_v1,pair,acquisition,purpose).digest()[:4],little) modulo (2**32-16); baseline uses pair,acquisition,quantile,baseline; old pair seeds retained exactly",
+  "seeds": {
+    "KLRG1_TIGIT": {
+      "01B_002": {
+        "fit": 975535998,
+        "validation": 3791356619,
+        "split": 3925692941,
+        "predict_block_0": 2471500609,
+        "predict_block_1": 2765328724,
+        "baseline": 3381447515
+      },
+      "12B_012": {
+        "fit": 1951698805,
+        "validation": 3469123296,
+        "split": 3909983080,
+        "predict_block_0": 2301062892,
+        "predict_block_1": 3447779936,
+        "baseline": 1751861295
+      },
+      "24B_023": {
+        "fit": 1207188375,
+        "validation": 2204428402,
+        "split": 1145066790,
+        "predict_block_0": 3913407011,
+        "predict_block_1": 1198812724,
+        "baseline": 2117366347
+      }
+    },
+    "CD57_CD28": {
+      "01B_002": {
+        "fit": 1838373858,
+        "validation": 3165072813,
+        "split": 2556684164,
+        "predict_block_0": 715940683,
+        "predict_block_1": 3979483549
+      },
+      "12B_012": {
+        "fit": 3152681084,
+        "validation": 3646312834,
+        "split": 1365338069,
+        "predict_block_0": 2174302042,
+        "predict_block_1": 1761405604
+      },
+      "24B_023": {
+        "fit": 1017815785,
+        "validation": 3048209764,
+        "split": 1960562107,
+        "predict_block_0": 2534924111,
+        "predict_block_1": 2777969732
+      }
+    },
+    "CD27_TIM3": {
+      "01B_002": {
+        "fit": 631663926,
+        "validation": 3621572212,
+        "split": 3742642348,
+        "predict_block_0": 1320112865,
+        "predict_block_1": 1911887587
+      },
+      "12B_012": {
+        "fit": 3340604347,
+        "validation": 4151032581,
+        "split": 977852030,
+        "predict_block_0": 1914809012,
+        "predict_block_1": 275515049
+      },
+      "24B_023": {
+        "fit": 2325786974,
+        "validation": 1919474682,
+        "split": 1292574052,
+        "predict_block_0": 303784994,
+        "predict_block_1": 2869172496
+      }
+    }
+  },
+  "baseline_seeds": {
+    "01B_002__KLRG1_TIGIT__q050": 3381447515,
+    "01B_002__KLRG1_TIGIT__q075": 3923962403,
+    "01B_002__CD57_CD28__q050": 815611517,
+    "01B_002__CD57_CD28__q075": 3500942545,
+    "01B_002__CD27_TIM3__q050": 545197906,
+    "01B_002__CD27_TIM3__q075": 2870996374,
+    "12B_012__KLRG1_TIGIT__q050": 1751861295,
+    "12B_012__KLRG1_TIGIT__q075": 3201638265,
+    "12B_012__CD57_CD28__q050": 896721193,
+    "12B_012__CD57_CD28__q075": 3260473198,
+    "12B_012__CD27_TIM3__q050": 393624831,
+    "12B_012__CD27_TIM3__q075": 1128988683,
+    "24B_023__KLRG1_TIGIT__q050": 2117366347,
+    "24B_023__KLRG1_TIGIT__q075": 2013895114,
+    "24B_023__CD57_CD28__q050": 1691329906,
+    "24B_023__CD57_CD28__q075": 3679595732,
+    "24B_023__CD27_TIM3__q050": 55831080,
+    "24B_023__CD27_TIM3__q075": 467701531
+  },
+  "scientific_recipe_path": "config/ACCEPTED_SCIENTIFIC_RECIPE.json",
+  "scientific_recipe_sha256": "c3fb91f97fc4644516e6754e852268e41c13ee2c89810045f4dfbdfbb243e7e0",
+  "scientific_policy": "Unchanged500 epoch cap/100 KL warm-up/post-warm-up observed-validation selection, same architecture/optimizer/training weights; continuous pair supports both thresholds",
+  "native_draws": {
+    "blocks": 2,
+    "draws_per_block": 256,
+    "total": 512,
+    "batch_size": 256,
+    "paired": true
+  },
+  "pseudocount_per_state": 0.5,
+  "primary_endpoint": "absolute conjunction-frequency error percentage points",
+  "secondary": [
+    "signed abundance/observed counts",
+    "binary Brier and clipped binary log loss bits EPS1e-6 unchanged",
+    "source-defined CD45 subgroup errors,all4 strata/counts",
+    "query development marginal proper scores",
+    "observed-panel HGB shadow holdout scores",
+    "four-state raw/smoothed/projected proper scores, genuine infinite zero-mass losses retained",
+    "state frequencies",
+    "both256-block numerical sensitivities",
+    "conditional fitted-model MCSE",
+    "runtime,cap,instability,explicit failures"
+  ],
+  "observed_panel_diagnostics": {
+    "provider": "auxiliary shadow HGB, not primary query provider",
+    "outer_holdout_fraction": 0.1,
+    "outer_seed": "stable seed(context_id,observed_panel,U_or_V)",
+    "fit_calibration": "same inherited75/25 on remaining90%",
+    "no_holdout_fit_or_calibration": true,
+    "no_neural_panel_draws": true,
+    "scope": "observed marginal diagnostics, not target dependence validation"
+  },
+  "four_state_policy": "No added native positive floor; raw/smoothed/projected distinguish. Zero assigned true-state mass -> genuine +inf, retained. Accepted old source/kNN full tables unavailable where not saved; primary vectors retained unchanged.",
+  "controls": [
+    "conditional_independence",
+    "constant_reference_odds",
+    "marginally_constrained_reference"
+  ],
+  "paired_contrast_direction": "method minus control; positive loss/absolute error is worse, positive signed-error delta means more positive bias, not necessarily worse",
+  "aggregation": "equal thresholds within pair, then equal3 pairs within acquisition; show each acquisition; overall mean descriptive only; incomplete summaries null, no silently dropped failure",
+  "prior_exposure": "All3 target acquisitions and17 reference acquisitions used previously; KLRG1/TIGIT median queries and posthoc correction already inspected. This is development, not untouched independent donor/patient/clinical validation.",
+  "zero_count_policy": "Keep counts and abs/signed pp errors; relative error undefined at observed0, no outcome-driven pseudocount",
+  "failure_policy": "Every method/context has prediction or explicit frozen failure; retain capped/unstable, no new seed/retry or selective deletion",
+  "scientific_decision_rule": "Compare incremental abundance effects against conditional independence AND constant association with all adverse queries/acquisitions retained. Non-cancelling consistent directional gains may justify separate independent evaluation, not validation or clinical utility. Native-output repair alone is a calibration/diagnostic contribution; inconsistent/negligible simple-control gains do not support transferred dependence as central accuracy claim. No clinical/numerical utility margin or query selector is invented.",
+  "no_query_selection": true,
+  "environment_migration": false,
+  "reserved_cohort_access": false,
+  "architecture_search": false,
+  "author_contact": false,
+  "Kaluza_export": false
+}

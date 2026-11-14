@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-03T10:23:08.338084+00:00",
+  "started_utc": "2026-11-03T10:23:04.240189+00:00",
+  "elapsed_seconds": 4.097916878999968,
+  "source_sha256": "ab5ee2821992463e4e78f526fba47aba209cf5aa27bb18c156f31e33b92dd870",
+  "protocol_sha256": "2454da4d301f7c06a706eeff71b8159796ae0740c40f1a21738a564d6f7524c5",
+  "models": {
+    "archived_entropy": {
+      "filename": "archived_entropy.json",
+      "sha256": "ae17362b6e4e69427e3c459f344a3fd77a126a456ad2d85f6246065ec8051d7e",
+      "fit_seconds": 0.0002567999999882886,
+      "candidates": 0
+    },
+    "grid_entropy": {
+      "filename": "grid_entropy.json",
+      "sha256": "90a939ea9cbe19a1ad1965ffa1948cfdc879769ae32e7f33d59b4ac956ffb0cb",
+      "fit_seconds": 0.3449872300000152,
+      "candidates": 2639
+    },
+    "identification_width": {
+      "filename": "identification_width.json",
+      "sha256": "fb2b5a0bbf20517ca96a720f7a23dd774208f0eeafec86f17e27cdbe4286035b",
+      "fit_seconds": 0.3146072429999549,
+      "candidates": 2639
+    },
+    "nominal_count_width": {
+      "filename": "nominal_count_width.json",
+      "sha256": "02e78b8a0f87434be3c0692ce726d440d2102bf199474737caea311f17c38bcc",
+      "fit_seconds": 3.2008191280000347,
+      "candidates": 2639
+    }
+  },
+  "target_arrays_opened_during_fit": false,
+  "target_outcomes_used": false,
+  "source_objective_scope": "training description, not held-out source validation",
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5"
+  }
+}

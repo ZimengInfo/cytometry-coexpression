@@ -1,0 +1,10 @@
+acquisition,scenario,max_difference
+01B_002,joint_80pct,0.0
+01B_002,split_40pct_each,0.0
+01B_002,V_absent_80pct_U,0.0
+12B_012,joint_80pct,0.0
+12B_012,split_40pct_each,0.0
+12B_012,V_absent_80pct_U,5.551115123125783e-17
+24B_023,joint_80pct,0.0
+24B_023,split_40pct_each,0.0
+24B_023,V_absent_80pct_U,0.0

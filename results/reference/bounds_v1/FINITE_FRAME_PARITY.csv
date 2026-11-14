@@ -1,0 +1,28 @@
+law,n,query,max_difference
+independent,200,"(0, 3)",0.0
+independent,200,"(0, 2, 3)",0.0
+independent,200,"(1, 2)",0.0
+independent,1000,"(0, 3)",0.0
+independent,1000,"(0, 2, 3)",0.0
+independent,1000,"(1, 2)",0.0
+independent,1800,"(0, 3)",0.0
+independent,1800,"(0, 2, 3)",0.0
+independent,1800,"(1, 2)",0.0
+mixture,200,"(0, 3)",0.0
+mixture,200,"(0, 2, 3)",0.0
+mixture,200,"(1, 2)",0.0
+mixture,1000,"(0, 3)",0.0
+mixture,1000,"(0, 2, 3)",0.0
+mixture,1000,"(1, 2)",0.0
+mixture,1800,"(0, 3)",0.0
+mixture,1800,"(0, 2, 3)",0.0
+mixture,1800,"(1, 2)",0.0
+even_parity,200,"(0, 3)",1.1102230246251565e-16
+even_parity,200,"(0, 2, 3)",0.0
+even_parity,200,"(1, 2)",0.0
+even_parity,1000,"(0, 3)",0.0
+even_parity,1000,"(0, 2, 3)",0.0
+even_parity,1000,"(1, 2)",0.0
+even_parity,1800,"(0, 3)",1.1102230246251565e-16
+even_parity,1800,"(0, 2, 3)",0.0
+even_parity,1800,"(1, 2)",0.0

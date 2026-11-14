@@ -1,0 +1,4 @@
+objective,chosen_feature,source_entropy_bits,lower,upper,width,known_joint_frequency,nature
+entropy,1,1.4689955935892813,0.0,0.5,0.5,0.25,"constructed deterministic count table, not patients"
+identification_width,0,1.9709505944546688,0.05,0.45,0.4,0.25,"constructed deterministic count table, not patients"
+nominal_count_width,0,1.9709505944546688,0.05,0.45,0.4,0.25,"constructed deterministic count table, not patients"

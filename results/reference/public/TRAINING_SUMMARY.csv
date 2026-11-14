@@ -1,0 +1,10 @@
+acquisition,pair,reused,status,error,epochs_executed,best_epoch,cap_reached,stopped_on_observed_patience,terminal_validation_unstable,original_fit_seconds,seconds_in_this_run,history_path,patient_id,donor_linkage
+01B_002,KLRG1_TIGIT,True,success,,500,497,True,False,False,742.7146307999501,0.36915509996470064,,,unknown
+12B_012,KLRG1_TIGIT,True,success,,458,407,False,True,False,487.1782341999933,0.1615876000141725,,,unknown
+24B_023,KLRG1_TIGIT,True,success,,307,256,False,True,False,325.5077670000028,0.15455580002162606,,,unknown
+01B_002,CD57_CD28,False,success,,355,304,False,True,False,537.3919561000075,549.2086718000937,,,unknown
+12B_012,CD57_CD28,False,success,,500,473,True,False,False,535.9749667000724,538.4205755000003,,,unknown
+24B_023,CD57_CD28,False,success,,500,478,True,False,False,522.2570990000386,524.8901306000771,,,unknown
+01B_002,CD27_TIM3,False,success,,500,475,True,False,False,746.8012379999273,752.8831352000125,,,unknown
+12B_012,CD27_TIM3,False,success,,490,439,False,True,False,511.1192119999323,513.7422742999624,,,unknown
+24B_023,CD27_TIM3,False,success,,500,491,True,False,False,537.5437649999512,540.2417713999748,,,unknown

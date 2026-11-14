@@ -1,0 +1,19 @@
+{
+  "stage": "development_extension_after_population_count_checks",
+  "rationale": "Existing complete acquisitions support random masking of a fixed event frame; this requires finite-frame rather than iid population inference.",
+  "no_real_data_access": true,
+  "seed": 72403,
+  "frame_size": 6000,
+  "laws": ["independent", "mixture", "even_parity"],
+  "events_per_panel": [200,1000,1800],
+  "panels": [[0,1],[1,2],[2,3]],
+  "queries": [[0,3],[0,2,3],[1,2]],
+  "replications": 100,
+  "alpha": 0.05,
+  "allocation": "single uniform permutation into three disjoint fixed-size panel samples; remaining rows unobserved",
+  "estimand": "entire fixed frame query frequency, NOT remaining-frame frequency or clinical population",
+  "confidence_construction": "Bonferroni over exact hypergeometric tail inversions of panel-state counts",
+  "primary_computation": "continuous feasible-set LP; conservative for integer finite-frame completions",
+  "reference": "full-state LP receives the identical limits in first replicate of every law/sample-size stratum",
+  "report_all": true
+}

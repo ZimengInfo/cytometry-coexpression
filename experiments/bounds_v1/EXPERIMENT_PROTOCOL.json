@@ -1,0 +1,12 @@
+{
+  "status": "bounded_constructed_development",
+  "date": "2026-11-01",
+  "scope": "No clinical or public event arrays; no fitted imputer; no existing artifact changed",
+  "confidence_alpha": 0.05,
+  "solver": "scipy.optimize.linprog, HiGHS, primal/dual tolerance 1e-9",
+  "comparison": "Sparse and full-state LPs receive exactly the same observation constraints and query",
+  "parity": {"seed": 15409, "dimensions": [4,6,8,10], "designs": ["chain","cycle","core","disconnected","overlapping_triples"], "repetitions_per_design_dimension": 3, "modes": ["exact","count_intervals"]},
+  "sampling": {"seed": 20317, "variables": 4, "panels": [[0,1],[1,2],[2,3]], "queries": [[0,3],[0,2,3],[1,2]], "laws": ["independent","mixture","even_parity"], "events_per_panel": [200,2000,20000], "replications_per_law_count": 100, "familywise_alpha": 0.05},
+  "resources": {"seed": 19011, "dimensions": [8,12,16,32,64], "core": [0,1], "panels": "core plus each remaining single marker", "query": "[2,d//2,d-1] all ones", "paired_full_reference_max_dimension":16,"repetitions":3},
+  "interpretation": "Synthetic population laws and iid sampling only. Coverage experiment does not prove coverage; proof states assumptions. Runtime comparison is against a full-state baseline, not existing optimized junction-tree software. No claim of new general theorem or prior-art superiority."
+}

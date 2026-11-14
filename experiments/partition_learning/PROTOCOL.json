@@ -1,0 +1,106 @@
+{
+  "schema": "bound_partition_learning_v1",
+  "created_utc": "2026-11-03T10:20:15.704719+00:00",
+  "status": "fixed_before_new_partition_fitting_and_target_scoring",
+  "question": "Does learning source-only partitions for conjunction bound width improve fixed-frame bounds compared with four-state entropy classification at fixed depth and own confidence budget?",
+  "design": "One post-hoc motivated development study on already exposed public acquisitions; not fresh donor validation or a registered protocol.",
+  "source_archive": "public_acquisition_pilot_v1.zip",
+  "reference_member": "data/prepared/COMMON_REFERENCE.npz",
+  "reference_expected_sha256": "ab5ee2821992463e4e78f526fba47aba209cf5aa27bb18c156f31e33b92dd870",
+  "source_role": "Same 102000 complete source rows from 17 acquisitions; three target acquisition exclusions unchanged; donor linkage unknown. Only source labels train partitions.",
+  "query_markers": [
+    "KLRG1",
+    "TIGIT"
+  ],
+  "query_cuts": [
+    1.2863946557044983,
+    0.7677052021026611
+  ],
+  "features": [
+    "CD45",
+    "CD3",
+    "CD14",
+    "CD4",
+    "CD8",
+    "CCR7",
+    "CD45RA"
+  ],
+  "targets": [
+    "01B_002",
+    "12B_012",
+    "24B_023"
+  ],
+  "masks": 30,
+  "mask_seed": 2026110201,
+  "mask_stream": "one numpy default_rng, targets in declared order; first floor(.4N) U, next floor(.4N) V",
+  "estimand": "conjunction frequency in whole historical evaluation frame: 22800,8800,8800 events",
+  "capacity": {
+    "max_depth": 2,
+    "max_leaves": 4,
+    "min_source_leaf": 500
+  },
+  "search": {
+    "candidate_grid": "per-node source-feature empirical quantiles j/128, j=1,...,127, linear interpolation; unique values with valid left/right source leaf counts",
+    "feature_order": "as listed",
+    "split_rule": "greedy minimization of weighted child objective; all feasible splits to depth 2 for a capacity-matched comparison; no zero-gain pruning; no target data used",
+    "tie_rule": "objectives within 1e-12: smallest abs(left_count-right_count), then feature index, then threshold; only numerical tie handling, not confidence tolerance"
+  },
+  "methods": {
+    "archived_entropy": "original full-depth6 entropy tree, truncated at depth2; no refit; own95 interval",
+    "grid_entropy": "new four-state entropy tree with identical candidate search to bound learners; attribution control",
+    "identification_width": "new tree minimizes weighted min(a,b,1-a,1-b); source empirical margins only",
+    "nominal_count_width": "PRIMARY new tree minimizes weighted plug-in hypergeometric interval width using nominal source-derived leaf counts"
+  },
+  "nominal_design": {
+    "frame_size": 10000,
+    "exposure_fraction_per_marker": 0.4,
+    "alpha": 0.05,
+    "leaf_budget": 4,
+    "formula": "Ng=max(1,floor(10000*source_leaf_weight+0.5)); ng=floor(.4*Ng); kgm=floor(ng*source_margin+0.5); equal-tail .05/(4*4); cost is source_leaf_weight times [min(Ha,Hb)-max(0,La+Lb-Ng)]/Ng",
+    "limit": "A deterministic nominal-count design proxy, NOT expected confidence width, not a new coverage calculation and not transferred count constraints. Nominal size is fixed; not selected from target labels."
+  },
+  "inference": "unchanged own_budget_bounds; alpha=.05 per independently fixed method; M=2G nonempty target backbone strata; tail=.05/(4G). Do NOT intersect or choose across methods.",
+  "primary_comparison": "nominal_count_width minus archived_entropy: per-mask width difference; negative favors bound learner",
+  "secondary_comparisons": [
+    "identification_width minus archived_entropy",
+    "grid_entropy minus archived_entropy",
+    "nominal_count_width minus grid_entropy",
+    "nominal_count_width minus identification_width"
+  ],
+  "endpoints": [
+    "interval width",
+    "containment of fixed-frame truth",
+    "paired width differences",
+    "source empirical width",
+    "evaluator-only exact target-marginal width",
+    "analytical/LP parity",
+    "counts and leaf occupancy",
+    "fit time not a general compute benchmark"
+  ],
+  "information_boundaries": "Freeze all learned trees before target event loading; expose each marker only on its panel to inference; freeze intervals before joint truth and exact-margin diagnostics; no target-selected depth, threshold, feature, grid, seed or method.",
+  "mechanism_controls": [
+    "two-feature deterministic association-distractor versus marginal-informative construction at depth1",
+    "same-marginal association perturbation invariance of bound objectives"
+  ],
+  "checks": [
+    "width identity",
+    "no fake target input to fit",
+    "input validation",
+    "deterministic serialization",
+    "same masks and unchanged archived comparator",
+    "analytical/LP parity",
+    "exact hypergeometric acceptance and adjacent rejection",
+    "nonempty/finite intervals"
+  ],
+  "scope_exclusions": [
+    "clinical CSVs",
+    "FORT DATA or gates",
+    "new FCS reading",
+    "new cohort downloads",
+    "neural/HGB refits",
+    "target tuning",
+    "new clinical/MRD interpretation",
+    "overwriting v5"
+  ],
+  "reporting": "Retain all methods, all three acquisitions, all 90 masks and adverse results. No donor p-values or best-method selector. No all-dataset superiority claim from three frames."
+}

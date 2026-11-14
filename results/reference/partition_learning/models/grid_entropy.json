@@ -1,0 +1,146 @@
+{
+  "schema": "source_only_bound_tree_v1",
+  "objective": "entropy",
+  "settings": {
+    "max_depth": 2,
+    "min_source_leaf": 500,
+    "grid_denominator": 128,
+    "nominal_frame": 10000,
+    "exposure_fraction": 0.4,
+    "alpha": 0.05,
+    "leaf_budget": 4,
+    "tie_atol": 1e-12
+  },
+  "n_source": 102000,
+  "n_features": 7,
+  "nodes": [
+    {
+      "id": 0,
+      "depth": 0,
+      "n_source": 102000,
+      "state_counts": [
+        34124,
+        16876,
+        16876,
+        34124
+      ],
+      "feature": 5,
+      "threshold": 3.560999646782875,
+      "left": 1,
+      "right": 4,
+      "source_objective_contribution": 1.9158452487075124,
+      "child_cost": 1.5045233322450882,
+      "n_candidates": 889,
+      "local_gain": 0.4113219164624242
+    },
+    {
+      "id": 1,
+      "depth": 1,
+      "n_source": 53391,
+      "state_counts": [
+        4092,
+        4884,
+        13247,
+        31168
+      ],
+      "feature": 3,
+      "threshold": 2.527271643280983,
+      "left": 2,
+      "right": 3,
+      "source_objective_contribution": 0.8123291509125729,
+      "child_cost": 0.7109039537924039,
+      "n_candidates": 875,
+      "local_gain": 0.10142519712016895
+    },
+    {
+      "id": 2,
+      "depth": 2,
+      "n_source": 40460,
+      "state_counts": [
+        1028,
+        2069,
+        8443,
+        28920
+      ],
+      "feature": -1,
+      "threshold": null,
+      "left": -1,
+      "right": -1,
+      "source_objective_contribution": 0.46488634027177
+    },
+    {
+      "id": 3,
+      "depth": 2,
+      "n_source": 12931,
+      "state_counts": [
+        3064,
+        2815,
+        4804,
+        2248
+      ],
+      "feature": -1,
+      "threshold": null,
+      "left": -1,
+      "right": -1,
+      "source_objective_contribution": 0.2460176135206339
+    },
+    {
+      "id": 4,
+      "depth": 1,
+      "n_source": 48609,
+      "state_counts": [
+        30032,
+        11992,
+        3629,
+        2956
+      ],
+      "feature": 5,
+      "threshold": 4.8773921728134155,
+      "left": 5,
+      "right": 6,
+      "source_objective_contribution": 0.6921941813325154,
+      "child_cost": 0.6566703608895337,
+      "n_candidates": 875,
+      "local_gain": 0.035523820442981746
+    },
+    {
+      "id": 5,
+      "depth": 2,
+      "n_source": 17849,
+      "state_counts": [
+        7706,
+        5801,
+        2029,
+        2313
+      ],
+      "feature": -1,
+      "threshold": null,
+      "left": -1,
+      "right": -1,
+      "source_objective_contribution": 0.313018717705034
+    },
+    {
+      "id": 6,
+      "depth": 2,
+      "n_source": 30760,
+      "state_counts": [
+        22326,
+        6191,
+        1600,
+        643
+      ],
+      "feature": -1,
+      "threshold": null,
+      "left": -1,
+      "right": -1,
+      "source_objective_contribution": 0.3436516431844997
+    }
+  ],
+  "leaf_ids": [
+    2,
+    3,
+    5,
+    6
+  ],
+  "fit_contract": "source features and two binary source outcomes only; no target labels, covariates, masks or scores"
+}

@@ -1,0 +1,16 @@
+acquisition,method,control,n_expected,n_success,mean_delta_abs_error_pp,better_contexts,worse_contexts,tied_contexts
+01B_002,cytovi_marginal_consistency,cytovi,6,6,-1.8519873231877566,4,2,0
+01B_002,cytovi_marginal_consistency,cytovi_smoothed,6,6,-1.8480891284339904,5,1,0
+01B_002,cytovi_marginal_consistency,conditional_independence,6,6,-0.038845008028509175,5,1,0
+01B_002,cytovi_marginal_consistency,constant_reference_odds,6,6,-0.45136862516351073,3,3,0
+01B_002,cytovi_marginal_consistency,marginally_constrained_reference,6,6,0.12393331156518378,2,4,0
+12B_012,cytovi_marginal_consistency,cytovi,6,6,-2.493600952534654,5,1,0
+12B_012,cytovi_marginal_consistency,cytovi_smoothed,6,6,-2.4966579351465215,6,0,0
+12B_012,cytovi_marginal_consistency,conditional_independence,6,6,0.0014174887200036855,3,3,0
+12B_012,cytovi_marginal_consistency,constant_reference_odds,6,6,-0.6530064985280917,4,2,0
+12B_012,cytovi_marginal_consistency,marginally_constrained_reference,6,6,0.08751751002572683,2,4,0
+24B_023,cytovi_marginal_consistency,cytovi,6,6,-3.408442508167956,5,1,0
+24B_023,cytovi_marginal_consistency,cytovi_smoothed,6,6,-3.3966752812415906,5,1,0
+24B_023,cytovi_marginal_consistency,conditional_independence,6,6,0.059516943665855755,2,4,0
+24B_023,cytovi_marginal_consistency,constant_reference_odds,6,6,-1.1555692427202346,5,1,0
+24B_023,cytovi_marginal_consistency,marginally_constrained_reference,6,6,0.05938329370959189,2,4,0

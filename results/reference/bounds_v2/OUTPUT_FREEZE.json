@@ -1,0 +1,48 @@
+{
+  "bounds_sha256": "c05432ae516439c2e0c24393286e58e020e89bacdf1825d88056a255874b62e3",
+  "points_sha256": "e9ca32e55d1b33d57354c992760643e3179b11e03d138c5ebbad6eb802fd65df",
+  "inputs": [
+    {
+      "acquisition": "01B_002",
+      "N": 22800,
+      "permitted_sha256": "dc85db9c5d0bc0ff5eb109f520f27472432b8f207922d6306a83f22ebaa52d66",
+      "truth_sha256": "fcc2776f97af3a9ac2f27ba2ec2c5cc8dcc850a59074fdd7baf972560b6c892c",
+      "partition_cells": [
+        1,
+        4,
+        4,
+        16,
+        52
+      ],
+      "partition_sha256": "1eaaeaee42ca1e127549668806830dacf1caf2182e91c93ea5552691ec6abfb0"
+    },
+    {
+      "acquisition": "12B_012",
+      "N": 8800,
+      "permitted_sha256": "a068a2420ca90df022012bfdb0b2816d3029dc019456adbbb6854f97d9d4f9bd",
+      "truth_sha256": "7684129f14ebef4a79ccbcbd98d6ce6b2958c83d6413b581e34b5ffe8f3c5a1d",
+      "partition_cells": [
+        1,
+        4,
+        4,
+        16,
+        51
+      ],
+      "partition_sha256": "bb889bc6ef47e75f6a2f089ff1c2f00d137cd1dc103c0a99ebe2b5ec69d0efca"
+    },
+    {
+      "acquisition": "24B_023",
+      "N": 8800,
+      "permitted_sha256": "91dbb6307a3542bd82934994642447d29615b898be6cf4a8498abcf15d942764",
+      "truth_sha256": "2eba1d16b40674fd2753bf6390f8d7b7055b8070bf54cb85a717e1ecc82e3f9c",
+      "partition_cells": [
+        1,
+        4,
+        4,
+        16,
+        52
+      ],
+      "partition_sha256": "9c386d2e61def6cd76c9f3a534fe92143a31bb340420d7970f9b6c090b7333cc"
+    }
+  ]
+}

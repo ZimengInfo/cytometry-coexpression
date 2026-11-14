@@ -1,0 +1,26 @@
+{
+  "status": "development_extension_on_previously_exposed_public_saved_measurements",
+  "source_archive": "public_acquisition_pilot_v1.zip",
+  "targets": ["01B_002", "12B_012", "24B_023"],
+  "frame": "Historical query frames (22800,8800,8800 events), NOT all events in original acquisitions",
+  "query": "KLRG1>1.2863946557044983 AND TIGIT>0.7677052021026611",
+  "threshold_origin": "unchanged shared-source medians in accepted pilot",
+  "shared_strata": "CD45 quartiles using saved edges [3.750157594680786,4.007519483566284,4.243609070777893], np.digitize(..., right=True)",
+  "categorical_encoding": "two bits encode four CD45 strata; they are not two biological markers",
+  "known_backbone": "whole-frame C counts may be used exactly; only U/V information is masked",
+  "alpha_per_acquisition_scenario": 0.05,
+  "confidence_mode": "uniform_without_replacement_finite_frame_hypergeometric",
+  "seed": 801349,
+  "replications": 50,
+  "scenarios": {
+    "joint_80pct": "both query markers observed on first 2*floor(0.4N) permuted rows",
+    "split_40pct_each": "C+U on first floor(0.4N) rows, C+V on next floor(0.4N) rows",
+    "V_absent_80pct_U": "C+U only on first 2*floor(0.4N) rows; V never supplied"
+  },
+  "comparison_limits": "Scenarios vary information availability, not equal reagent or measurement cost. C is common and observed in the complete frame. These are artificial omissions, not physical assays.",
+  "evaluation": "whole historical query-frame phenotype frequency; aggregate observed joint truth read by evaluation after all bound records saved",
+  "strong_reference": "full-state LP receives identical constraints in replication 0 for each scenario/acquisition",
+  "no_selection": "all scenarios, acquisitions and masks retained; no threshold/model/tolerance selection",
+  "scope": "No clinical/reserved events; no new FCS parsing, model fitting, predictions from historical models, donor identity inference, or external assay calibration",
+  "prior_exposure": "Frames, cutoffs and many original query outcomes were already used for development; this is not independent validation"
+}

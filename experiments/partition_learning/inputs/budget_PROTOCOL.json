@@ -1,0 +1,110 @@
+{
+  "schema": "confidence_budget_comparison_v1",
+  "created_utc": "2026-11-03T09:39:03.817064+00:00",
+  "status": "frozen_before_new_own_budget_results",
+  "design": "Post-hoc motivated, controlled development comparison on previously exposed public acquisitions and existing 90 masks. Not external validation or a registered prospective study.",
+  "question": "Does the archived simultaneous multiresolution bound improve interval width relative to each fixed standalone partition granted its own total alpha=.05?",
+  "targets": [
+    "01B_002",
+    "12B_012",
+    "24B_023"
+  ],
+  "expected_frames": [
+    22800,
+    8800,
+    8800
+  ],
+  "query": "KLRG1 > 1.2863946557044983 AND TIGIT > 0.7677052021026611",
+  "estimand": "whole historical fixed evaluation frame",
+  "partitions": [
+    "unstratified",
+    "source_CD45_quartiles",
+    "source_tree_depth2",
+    "source_tree_depth4",
+    "source_tree_depth6"
+  ],
+  "reference_partition": "reuse SOURCE_TREE_FROZEN.json verbatim; no refit; reuse stored CD45 edges",
+  "masks": 30,
+  "mask_seed": 2026110201,
+  "mask_rng": "single numpy.default_rng stream; targets in archived order",
+  "exposure": "first floor(.4*N) U; next floor(.4*N) V; neither on remainder",
+  "alpha": 0.05,
+  "new_standalone_allocation": "For partition r with G_r nonempty known-backbone strata: M_r=2*G_r scalar intervals; total alpha=.05; inclusive equal-tail inversion with tail alpha/(2*M_r). No hidden target outcome determines G_r.",
+  "archived_family_allocation": "M_all=2*sum_r G_r; tail alpha/(2*M_all); cumulative full family unchanged.",
+  "primary_comparison": {
+    "candidate": "archived_full_family",
+    "control": "source_tree_depth2_own_budget",
+    "paired_difference": "100*(candidate_width-control_width); positive favors standalone control"
+  },
+  "secondary_comparisons": "own-budget global, CD45, depth4, depth6 each separately vs archived full family; shared-budget counterparts retained only as ablation; no target-wise selector",
+  "primary_outcome": "paired interval width difference (pp), separately for each acquisition; no clinical tolerance or hypothesis test",
+  "other_outcomes": [
+    "coverage of each frame frequency",
+    "failure count",
+    "mean lower and upper",
+    "mean median min max paired width difference",
+    "descriptive mask variability",
+    "per-partition confidence penalty",
+    "shared-to-combined constraint gain"
+  ],
+  "coverage_scope": "At least .95 for each fixed procedure and target random-mask experiment. NOT simultaneous .95 across standalone procedures, frames, masks, or selecting the narrowest after inspection.",
+  "result_slots": {
+    "new_own_budget": 450,
+    "shared_budget_ablation": 450,
+    "archived_cumulative": 450,
+    "archived_joint_control": 90
+  },
+  "strong_comparator": "two-sided hypergeometric inversion + analytical stratified Frechet; LP parity check with same observations",
+  "pre_run_tests": "generated counts only: exact rational tiny frames, zero/full/no-exposure boundaries, alpha budget algebra, nesting of own in shared, fail-closed validation, analytic/LP parity",
+  "fidelity_gates": [
+    "member hashes match archived receipts",
+    "same partition hashes",
+    "all 90 archived observed-count hashes reproduced",
+    "shared intervals and cumulative endpoints reproduce within 1e-8"
+  ],
+  "failure_policy": "retain all expected slots; stop for input/provenance mismatch; never drop or choose another seed for an unfavorable result",
+  "excluded": [
+    "new queries",
+    "new masks",
+    "new source trees or model fits",
+    "query-aware objective development",
+    "clinical/reserved events",
+    "original FCS",
+    "new dataset downloads",
+    "authors contact",
+    "environment installations",
+    "original manuscript/output modification"
+  ],
+  "delivered_materials": [
+    "complete aggregate counts and intervals",
+    "paired contrasts and summaries",
+    "implementation and tests",
+    "protocol and receipts",
+    "scientific report",
+    "manuscript-ready correction; possible separate v5 revision only after results"
+  ],
+  "input_files": [
+    {
+      "name": "panel_query_bounds_v2.zip",
+      "bytes": 168477,
+      "sha256": "eae10474b2b5a41ae324891b5ba96162b03ff8c35f96cbd0bff9b5d8d6b59e62"
+    },
+    {
+      "name": "JBI_submission_package_v4.zip",
+      "bytes": 3253521,
+      "sha256": "697644ca16fc2d78a1bd99f70d81dfb1335bd085acbb2243e42b4208d1abd40d"
+    },
+    {
+      "name": "public_acquisition_pilot_v1.zip",
+      "bytes": 190265597,
+      "sha256": "b1b366e95c58e9668ba7fcfb623a2dfe034a29f67a603913b4f28f3532d28f05"
+    }
+  ],
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3"
+  }
+}
