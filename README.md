@@ -1,42 +1,85 @@
 # Incomplete-panel cytometry
 
-Local source-code candidate for **Measurement-supported bounds and reference-assisted estimates for incomplete flow-cytometry panels**.
+Research code for **Measurement-supported bounds and reference-assisted estimates for incomplete flow-cytometry panels**.
 
-**Unreleased and incomplete for publication.** Original source for the current `interval_widths` and `ranges_and_estimates` figures has not been recovered. No replacement renderer or scientific method has been invented. A software license and confirmed software-contributor citation remain subject to rights-holder approval; no software LICENSE or CITATION.cff is asserted. `0.0.0.dev0` is only an unreleased packaging identifier, not a published version.
+When two markers are measured on different cells, their individual frequencies do not tell us how many cells are positive for both. This project studies what can still be learned from those incomplete measurements, and what additional assumptions are needed to make a prediction.
 
-## Core CPU installation
+## What the framework does
 
-Use a separate environment with Python 3.13. Install from this directory:
+The framework keeps two outputs separate:
+
+| Output | Question it answers |
+| --- | --- |
+| **Measurement-supported bounds** | What range of phenotype frequencies is compatible with the target measurements and the specified sampling model? |
+| **Reference-assisted estimates** | What frequency is predicted when an association learned from jointly measured reference specimens is applied to the target? |
+
+Markers shared across panels can be used to group similar cells. Reference specimens may help define those groups without requiring their co-expression frequencies to hold in the target specimen. Using reference co-expression to select a point estimate is a separate modelling choice.
+
+The code includes full-state and sparse bounds calculations, sampling-aware count constraints, common-marker stratification, reference-assisted estimation, and the controlled comparisons reported in the manuscript. The partition-learning extension is included as an exploratory study, not as the primary procedure.
+
+## Quick start
+
+Use an activated **Python 3.13** environment and run the following commands from the repository root:
 
 ```sh
 python -m pip install ".[test]"
+python examples/synthetic_bounds.py --output-dir ../ipc-outputs/synthetic
 python -m pytest -q -p no:cacheprovider
-python examples/synthetic_bounds.py --help
-python examples/synthetic_bounds.py --output-dir /path/to/NEW/synthetic-output
 ```
 
-Replace illustrative external paths with your own. Outputs must be new directories outside this release. The example uses only a fixed four-state constructed distribution and compares the original full-state and query-aware solvers. It neither reads biological events nor fits an estimator.
+The synthetic example runs on a CPU and needs no cytometry files. It uses a small constructed distribution to compare the full-state and query-aware solvers. It is a demonstration of the computation, not a biological experiment.
 
-## Saved-table visualizations
+Choose a new output directory for each run. The scripts keep generated outputs outside the repository so that saved reference results are not overwritten. Use `--help` to inspect a script's options.
+
+The core installation does not install PyTorch or scvi-tools. Optional generative-model comparisons have separate environment requirements described in [environments/README.md](environments/README.md).
+
+## Reproduce the figures
+
+The two main result figures can be rendered directly from the included aggregate tables:
 
 ```sh
-python visualization/public_estimator_figures.py --help
-python visualization/public_estimator_figures.py --results-dir results/reference/public --output-dir /path/to/NEW/public-plots
-python visualization/paired_width_difference.py --help
-python visualization/paired_width_difference.py --results-dir results/reference/budget_comparison_v1 --output-dir /path/to/NEW/paired-plot
+python visualization/bounds_figures.py --output-dir ../ipc-outputs/main-figures
 ```
 
-These retain the relevant original plotting sections, excluding clinical outputs. Public contrasts and the post-hoc illustrative subgroup display use the complete saved public tables. The paired-width plot uses every mask in its declared depth-two comparison. Replotting is not model retraining or raw-event reproduction. The other two current plotting sources remain missing.
+This writes `interval_widths` and `ranges_and_estimates` in PDF, SVG, and PNG formats. It checks the archived input hashes and displayed values before plotting. No event data, model training, or new bound calculations are needed.
 
-## Contents and limits
+The other saved-table plots use:
 
-- `src/`: recovered bounds, finite-frame inversion, stratified/budget programs, exploratory source-only partition learning, generic local estimation cores, and separately named historical public comparator variants.
-- `tests/`: selected original synthetic fixtures plus packaging output safety.
-- `experiments/`: original controlled-study drivers with import, path and explicit-output adaptations. They require the original input artifacts for data-dependent execution. Their scientific studies were **not rerun** in packaging.
-- `results/reference/`: copied synthetic/public aggregate records and small public-source partition JSON, including adverse results. Clinical patient-level/aggregate records, raw events, per-event predictions and native neural weights are not included.
-- `data/README.md`: original public input and checksum, access restrictions and absent artifacts.
-- [Reproduction](docs/reproduction.md), [methods and limits](docs/methods_and_limits.md), [dependency notices](THIRD_PARTY_NOTICES.md).
+```sh
+python visualization/public_estimator_figures.py --results-dir results/reference/public --output-dir ../ipc-outputs/public-estimators
+python visualization/paired_width_difference.py --results-dir results/reference/budget_comparison_v1 --output-dir ../ipc-outputs/paired-widths
+```
 
-Public generative-model reproduction is optional and was not exercised in the isolated CPU environment. See `environments/README.md`; core installation does not install PyTorch/scvi-tools. Acquisition identifiers do not establish independent patients. The patient-held-out benchmark remains blocked on authoritative donor/specimen linkage.
+Editable sources for the two conceptual diagrams are in `visualization/diagrams/`. Open the `.drawio` files in draw.io to revise the diagrams.
 
-The manuscript, publisher templates, internal transfer records, review logs, raw archives, clinical outputs and historical environments are intentionally outside this candidate. No remote repository or deposit is implied.
+See [figure reproduction](docs/figure_reproduction.md) for the exact inputs and display conventions. Re-rendering a saved table reproduces a figure, not the experiment that generated the table. Instructions for data-dependent analyses are in [reproduction](docs/reproduction.md).
+
+## Repository guide
+
+| Directory | Contents |
+| --- | --- |
+| `src/incomplete_panel_cytometry/` | Bounds, sampling, estimation, and comparator implementations |
+| `examples/` | A small synthetic example to start with |
+| `experiments/` | Drivers for the studies described in the manuscript |
+| `tests/` | Synthetic fixtures and implementation checks |
+| `visualization/` | Plotting scripts and editable diagrams |
+| `results/reference/` | Saved synthetic and public-data aggregate results |
+| `data/` | Public-data sources and access instructions |
+| `environments/` | Environment specifications for core and optional workflows |
+| `docs/` | Reproduction instructions and methodological assumptions |
+
+## Data and interpretation
+
+Public data should be obtained from the original source described in [data/README.md](data/README.md). Raw cytometry archives are not bundled here. Clinical event data and clinical result tables are also excluded, so the repository alone does not reproduce the restricted clinical analyses.
+
+The public masking experiments hide selected measurements in otherwise complete acquisitions. They test inference under a controlled observation design; they do not establish that physical tubes, fluorochromes, instruments, or laboratories are interchangeable. Acquisition IDs are not verified independent-patient IDs, and repeated masks are technical repetitions.
+
+Bounds depend on the specified observation model and fixed phenotype definition. A reference-assisted estimate is a prediction, not a newly measured cell population. The software is intended for methodological research, not clinical diagnosis.
+
+See [methods and limits](docs/methods_and_limits.md) and [reproduction status](docs/reproduction_status.md) for details.
+
+## Manuscript, citation, and license
+
+Associated manuscript: *Measurement-supported bounds and reference-assisted estimates for incomplete flow-cytometry panels*.
+
+The repository is being prepared for its first release. Software-contributor metadata, a versioned citation, and the project license remain to be finalized. No open-source license has yet been assigned. Third-party notices are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
