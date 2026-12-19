@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original dataset."
+title: "Paired cytometry coexpression across donors and visits"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Hou
+    given-names: Runlin
+    orcid: "https://orcid.org/0009-0002-0770-0352"
+  - family-names: Wang
+    given-names: Zimeng
+    orcid: "https://orcid.org/0000-0003-2757-7208"
+references:
+  - type: data
+    authors:
+      - family-names: Glehr
+        given-names: Gunther
+      - family-names: Hutchinson
+        given-names: James A.
+    title: "Cross-platform cytometry benchmark data"
+    doi: "10.5281/zenodo.17094078"
+    version: "1.0"

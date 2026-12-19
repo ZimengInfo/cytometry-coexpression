@@ -1,0 +1,26 @@
+group,role,method,intervals,misses,mask_families,families_with_miss,empty,total_wrong,min_mean_abstained,max_mean_abstained
+FORT,exploratory pilot,joint_subset,15120,13,540,13,0,0,41.53333333333333,90.66666666666667
+FORT,exploratory pilot,equal_original,15120,7,540,7,0,0,43.53333333333333,87.96666666666667
+FORT,exploratory pilot,equal_signs,15120,7,540,7,0,0,42.833333333333336,87.96666666666667
+FORT,exploratory pilot,direct80_original,15120,10,540,10,0,0,41.4,87.5
+FORT,exploratory pilot,direct80_signs,15120,10,540,10,0,0,41.13333333333333,87.5
+R1_train,development: training,joint_subset,54000,13,540,13,0,0,610.6666666666666,1224.9666666666667
+R1_train,development: training,equal_original,54000,4,540,4,0,0,623.8333333333334,1222.6
+R1_train,development: training,equal_signs,54000,4,540,4,0,0,616.4333333333333,1222.6
+R1_train,development: training,direct80_original,54000,10,540,10,0,0,606.9333333333333,1222.1333333333334
+R1_train,development: training,direct80_signs,54000,10,540,10,0,0,602.3333333333334,1222.1
+R1_validation,development: validation,joint_subset,54000,18,540,16,0,0,566.5,1225.0
+R1_validation,development: validation,equal_original,54000,6,540,5,0,0,543.5333333333333,1224.9
+R1_validation,development: validation,equal_signs,54000,6,540,5,0,0,540.9333333333333,1224.9
+R1_validation,development: validation,direct80_original,54000,12,540,10,0,0,561.1,1224.8666666666666
+R1_validation,development: validation,direct80_signs,54000,12,540,10,0,0,559.0333333333333,1224.8666666666666
+R1_test,development: test,joint_subset,57240,22,540,22,0,0,638.8333333333334,1378.0
+R1_test,development: test,equal_original,57240,5,540,5,0,0,649.2666666666667,1377.9
+R1_test,development: test,equal_signs,57240,5,540,5,0,0,644.6666666666666,1377.8666666666666
+R1_test,development: test,direct80_original,57240,16,540,16,0,0,632.8666666666667,1377.8333333333333
+R1_test,development: test,direct80_signs,57240,16,540,16,0,0,627.8666666666667,1377.8333333333333
+R2,secondary and exploratory,joint_subset,56160,9,540,9,0,0,549.8333333333334,1325.9666666666667
+R2,secondary and exploratory,equal_original,56160,5,540,5,0,0,558.2333333333333,1323.6
+R2,secondary and exploratory,equal_signs,56160,5,540,5,0,0,551.6333333333333,1323.6
+R2,secondary and exploratory,direct80_original,56160,8,540,8,0,0,543.6333333333333,1323.1666666666667
+R2,secondary and exploratory,direct80_signs,56160,8,540,8,0,0,539.1666666666666,1323.1666666666667

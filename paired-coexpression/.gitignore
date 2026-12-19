@@ -1,0 +1,7 @@
+# Keep jobs and downloads out of repository history.
+/*
+!/.gitignore
+!/README.md
+!/CITATION.cff
+!/THIRD_PARTY_NOTICES.md
+!/cytometry-coexpression/

@@ -1,0 +1,13 @@
+parent,marker_B,source,delta_pp,subset,claims,agree_above,agree_not_above,other_reversals,other_ties,loo_no_claims,loo_min_above_of_claims_pct,loo_max_above_of_claims_pct
+CD8,CD28,navios,5,all,697,694,3,0,0,0,99.540582,99.850969
+CD8,CD28,lx,5,all,623,620,3,0,0,0,99.48542,100.0
+CD8,CD27,navios,5,all,103,71,27,5,0,0,60.493827,100.0
+CD8,CD27,lx,5,all,27,27,0,0,0,0,100.0,100.0
+CD8,PD1,navios,5,all,0,0,0,0,0,52,,
+CD8,PD1,lx,5,all,0,0,0,0,0,52,,
+CD4,CD28,navios,5,all,287,259,28,0,0,0,88.429752,92.653061
+CD4,CD28,lx,5,all,324,265,59,0,0,0,78.853047,84.039088
+CD4,CD27,navios,5,all,43,0,40,3,0,1,0.0,0.0
+CD4,CD27,lx,5,all,0,0,0,0,0,52,,
+CD4,PD1,navios,5,all,0,0,0,0,0,52,,
+CD4,PD1,lx,5,all,0,0,0,0,0,52,,

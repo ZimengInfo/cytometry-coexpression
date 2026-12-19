@@ -1,10 +1,22 @@
-# Incomplete-panel cytometry
+# Cytometry coexpression
+
+This repository contains two studies of what separate marker measurements can establish about coexpression.
+
+## Paired instruments and repeat visits
+
+[Study guide](paired-coexpression/README.md) · [Reproduce figures and tables](paired-coexpression/cytometry-coexpression/REPRODUCIBILITY.md) · [Data and attribution](paired-coexpression/cytometry-coexpression/DATA_PROVENANCE.md)
+
+The paired study asks when separate counts establish which specimen has the higher double-positive frequency and whether a minimum difference holds on both instruments. Its figures and tables can be generated from the bundled summaries and one synthetic example. Full reconstruction starts from published CD3-gated acquisitions. This study has its own software environments and [notices](paired-coexpression/THIRD_PARTY_NOTICES.md).
+
+## Incomplete-panel cytometry
+
+The remaining instructions on this page apply to the earlier incomplete-panel study.
 
 Research code for **Measurement-supported bounds and reference-assisted estimates for incomplete flow-cytometry panels**.
 
 When two markers are measured on different cells, their individual frequencies do not tell us how many cells are positive for both. This project studies what can still be learned from those incomplete measurements, and what additional assumptions are needed to make a prediction.
 
-## What the framework does
+### What the framework does
 
 The framework keeps two outputs separate:
 
@@ -17,7 +29,7 @@ Markers shared across panels can be used to group similar cells. Reference speci
 
 The code includes full-state and sparse bounds calculations, sampling-aware count constraints, common-marker stratification, reference-assisted estimation, and the controlled comparisons reported in the manuscript. The partition-learning extension is included as an exploratory study, not as the primary procedure.
 
-## Quick start
+### Quick start
 
 Use an activated **Python 3.13** environment and run the following commands from the repository root:
 
@@ -33,7 +45,7 @@ Choose a new output directory for each run. The scripts keep generated outputs o
 
 The core installation does not install PyTorch or scvi-tools. Optional generative-model comparisons have separate environment requirements described in [environments/README.md](environments/README.md).
 
-## Reproduce the figures
+### Reproduce the figures
 
 The two main result figures can be rendered directly from the included aggregate tables:
 
@@ -54,7 +66,7 @@ Editable sources for the two conceptual diagrams are in `visualization/diagrams/
 
 See [figure reproduction](docs/figure_reproduction.md) for the exact inputs and display conventions. Re-rendering a saved table reproduces a figure, not the experiment that generated the table. Instructions for data-dependent analyses are in [reproduction](docs/reproduction.md).
 
-## Repository guide
+### Repository guide
 
 | Directory | Contents |
 | --- | --- |
@@ -68,7 +80,7 @@ See [figure reproduction](docs/figure_reproduction.md) for the exact inputs and 
 | `environments/` | Environment specifications for core and optional workflows |
 | `docs/` | Reproduction instructions and methodological assumptions |
 
-## Data and interpretation
+### Data and interpretation
 
 Public data should be obtained from the original source described in [data/README.md](data/README.md). Raw cytometry archives are not bundled here. Clinical event data and clinical result tables are also excluded, so the repository alone does not reproduce the restricted clinical analyses.
 
@@ -78,7 +90,7 @@ Bounds depend on the specified observation model and fixed phenotype definition.
 
 See [methods and limits](docs/methods_and_limits.md) and [reproduction status](docs/reproduction_status.md) for details.
 
-## Manuscript, citation, and license
+### Manuscript, citation, and license
 
 Associated manuscript: *Measurement-supported bounds and reference-assisted estimates for incomplete flow-cytometry panels*.
 

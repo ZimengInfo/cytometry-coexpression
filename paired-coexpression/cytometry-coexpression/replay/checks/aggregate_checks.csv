@@ -1,0 +1,87 @@
+stage,table,source,key,rows,fields,cells,integer_literals,decimal_literals,empty,other,max_abs,sha256,byte_match,status
+matched,matched/R1_test_matched.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp|arm,48,30,1440,816,291,45,288,0.000000,b2b0f1596acabbfd33af4bd56febcc3c4841e0f74d17b360b10bb224fd5042ec,True,PASS
+matched,matched/R1_train_matched.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp|arm,48,30,1440,816,261,75,288,0.0,04839400092236592888cc089635dea8c6d07c22772ce4efdca1f80587a6bb87,True,PASS
+matched,matched/R1_validation_matched.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp|arm,48,30,1440,816,291,45,288,0.000000,67bf8984cf513c4222658bc0865561e1d5200a8cfa9ae02780d23bb7cd14a1f2,True,PASS
+matched,matched/checks/R1_test_checks.csv,original ZIP,group|arm,2,23,46,36,0,2,8,0,d52c720f9920f2c24fa838d0fb38d116504980d79e755639b24c06a93c0409cb,True,PASS
+matched,matched/checks/R1_train_checks.csv,original ZIP,group|arm,2,23,46,36,0,2,8,0,17282ee4d37db709fe8d8f0be9fc6f56a8baf1fd48c0eb04625bbf6c375be1e2,True,PASS
+matched,matched/checks/R1_validation_checks.csv,original ZIP,group|arm,2,23,46,36,0,2,8,0,13e613af23bd4eb66153c6ddb095e4133fb1a130d2807b7aef1ac41e2f562227,True,PASS
+matched,matched/checks/paired_replay.csv,review + original ZIP,group|table,6,9,54,30,0,0,24,0,95522eac26930f7e5c2e03bf4a07ae6857f3406a6e13f15ec8e1515aa161ed89,True,PASS
+matched,matched/comparisons/R1_test_comparison.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp,24,38,912,216,496,80,120,0.000000,a8fe6e2781c1296a35da3b1a34d6238e904675cc5f335b2f4fb9e6369f8edee9,True,PASS
+matched,matched/comparisons/R1_train_comparison.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp,24,38,912,216,446,130,120,0.0,a303113bfef438899dc03673c194784baab84af8d449d465096e7ae95f60506e,True,PASS
+matched,matched/comparisons/R1_validation_comparison.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp,24,38,912,216,496,80,120,0.000000,fadbcccecfcc2b5120944168ba63ab0bbc61f23f134385e114a42a0c4be45963,True,PASS
+matched,matched/qc/R1_test_partitions.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp|arm,48,27,1296,1008,0,0,288,0,e7ff2779ca02314fcde6bcdff4d2c0d608df53b3e9b7a586c1c1d2c925c4a5b6,True,PASS
+matched,matched/qc/R1_train_partitions.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp|arm,48,27,1296,1008,0,0,288,0,3f1236d69e8d2bbc9fdb64e20226461077eda1843c1d216d1820a04a6f023635,True,PASS
+matched,matched/qc/R1_validation_partitions.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp|arm,48,27,1296,1008,0,0,288,0,520f62e25024ce9765c624a1af349353c82c9ba378976be8ff9a0c8f0f5569fe,True,PASS
+matched,matched/qc/visit_qc.csv,original ZIP,group|visit_role,6,18,108,90,0,0,18,0,968bca7cda31ca719257104e15e7b6d97ae94e422481642cc945ac3cca064645,True,PASS
+overlap,overlap/FORT/checks.json,review + original ZIP,JSON fields,1,12,12,,,,,,ed68b78931cf10496741808b0d205c999418fc4e4dc9f43e1944497101867746,True,PASS
+overlap,overlap/FORT/overlap_results.csv,review + original ZIP,parent|marker_A|marker_B|overlap_pct|method,90,20,1800,900,504,36,360,0E-15,8aea7e484234b3a558e8880aac472b0a7e92c7141b08515856fc733d766f166e,True,PASS
+overlap,overlap/R1_test/checks.json,review + original ZIP,JSON fields,1,12,12,,,,,,d8ee636b530daf5ea11c59180bf90b07d84a8b7a9472776190a88aeeb7304d5e,True,PASS
+overlap,overlap/R1_test/overlap_results.csv,review + original ZIP,parent|marker_A|marker_B|overlap_pct|method,90,20,1800,900,504,36,360,0E-15,b830d46db4b7c4bd690880422e476e3503956a07d5cc4865d53198151d2317f5,True,PASS
+overlap,overlap/R1_train/checks.json,review + original ZIP,JSON fields,1,12,12,,,,,,c739b5f2eabd917204eb470a1b4aa7df43b0c20dc0e7b7771b9cd15df4769459,True,PASS
+overlap,overlap/R1_train/overlap_results.csv,review + original ZIP,parent|marker_A|marker_B|overlap_pct|method,90,20,1800,900,504,36,360,0E-15,e4c9a2c7b1aa3ebcaec0195adc455b27a46d1d64a284e5a231fd6543f51d7044,True,PASS
+overlap,overlap/R1_validation/checks.json,review + original ZIP,JSON fields,1,12,12,,,,,,c739b5f2eabd917204eb470a1b4aa7df43b0c20dc0e7b7771b9cd15df4769459,True,PASS
+overlap,overlap/R1_validation/overlap_results.csv,review + original ZIP,parent|marker_A|marker_B|overlap_pct|method,90,20,1800,900,504,36,360,0E-15,9cd77a0d00febe829aef56b47038cf10eb908ae2a35bc6aca7bd4f6fb5366746,True,PASS
+overlap,overlap/R2/checks.json,review + original ZIP,JSON fields,1,12,12,,,,,,9015d46d04fd8dcb482358008a664676e169e7d773bea9a0dbf31123bc6ae613,True,PASS
+overlap,overlap/R2/overlap_results.csv,review + original ZIP,parent|marker_A|marker_B|overlap_pct|method,90,20,1800,900,504,36,360,0E-15,e5bd6cdae05782f3cf0790ceedd6e37628eefd64281fe0b0fe850499fab7248b,True,PASS
+overlap,overlap/comparison_checks.csv,review + original ZIP,group,5,26,130,36,26,8,60,0E-30,5ec54efd2a80244c87ee1790d0d1208f1f9507e5129a634a67b8b2a8f2fe8412,True,PASS
+overlap,overlap/coverage_summary.csv,review + original ZIP,group|method,25,11,275,150,50,0,75,0E-13,3be77ea60743aca597ebc315bba1c24e4afea52987cb26456711bbc4a2f4a67e,True,PASS
+overlap,overlap/new_summary.csv,review + original ZIP,cohort|parent|marker_A|marker_B,30,8,240,0,120,0,120,0E-14,65f938a27e760ba74e3d21e0fa459dd4742f8a779a27f798b418aef32f81ae80,True,PASS
+overlap,overlap/overlap_contrasts.csv,review + original ZIP,group|parent|marker_A|marker_B|overlap_pct,90,16,1440,90,900,0,450,0E-16,14378d43056657def7bb8ba421544fa703c5e852ffe0f8fc39abe8d398af811c,True,PASS
+overlap,overlap/paired_comparisons.csv,review + original ZIP,group|parent|marker_A|marker_B|overlap_pct|method,360,20,7200,3240,1800,0,2160,0E-15,8d71815b40521d21e5606c7310da5f79ed600394a6c6a4965151b2247fd39d4a,True,PASS
+primary,primary/bridge_summary.csv,review + original ZIP,cohort|parent|marker_A|marker_B|denominator|partition|design|percent_joint,2244,40,89760,32563,26801,14688,15708,0E-12,12604ad0429e4ce2cc6c8c1215df405128ec444b5c82ce05a7e2eddc7eebfce8,True,PASS
+primary,primary/gate_and_join_QC.csv,review + original ZIP,cohort|visit|row_type|instrument|parent|marker_A|marker_B|shared_marker,224,46,10304,3552,0,5104,1648,0,6b7a9313622916555255c2216cf15d80c48f917555e5b90f11303ac71753d449,True,PASS
+primary,primary/interval_coverage.csv,review + original ZIP,cohort|parent|marker_A|marker_B|partition|design|percent_joint,1122,23,25806,15966,3108,0,6732,0E-15,1bc14e52ac77c64a0cf2e42d08a80245aecc521929bfa14009071241e4261fa3,True,PASS
+primary,primary/inventory.csv,review + original ZIP,section|cohort|scope|metric,105,7,735,105,0,42,588,0,97140aa01bb4673805a1f8c69cf29173ac3efd6f9585b2167c81feed35471deb,True,PASS
+primary,primary/primary_contrast.csv,review + original ZIP,cohort|parent|denominator|comparison,30,21,630,261,159,0,210,0E-14,6d94785e5abe6e250aff836c96692739da1bc2bac753d379bcbc92990d90d580,True,PASS
+primary,primary/sensitivity_summary.csv,review + original ZIP,cohort|parent|marker_A|marker_B|record_type|denominator|comparison|partition|design|percent_joint|filter|cut_pp|delete_any_k,561,51,28611,4805,1571,16814,5421,0.00,be6efa64aa758aed459e90c4729c31f73d40fd1146d1097442eecf75c11087cf,True,PASS
+primary,primary/summary.csv,review + original ZIP,cohort|parent|marker_A|marker_B|denominator|partition,204,55,11220,7016,2200,576,1428,0E-12,b741d4912b6a72e31922a1928557bd00736e53558419d3589a99b72b97424807,True,PASS
+thresholds,thresholds/FORT/gaps.csv,original ZIP,parent|marker_A|marker_B|precision|delta_pp,72,14,1008,504,213,3,288,0.0,109307b02f38f07b6c644706b306d29f6344e5a494a063f8f101df9948aa87ab,True,PASS
+thresholds,thresholds/FORT/predictor.csv,original ZIP,parent|marker_A|marker_B,6,11,66,48,0,0,18,0,e269db355a8aaf5d63238097b38b545c364b672321be238aaf125a28e5a3ad09,True,PASS
+thresholds,thresholds/FORT/transfer.csv,original ZIP,parent|marker_A|marker_B|precision|delta_pp|source,144,18,2592,1296,360,72,864,0.0,fe39285dd1232de3c229b20c0f5d4b4505e1fb0f138188e13819a49af5a90a69,True,PASS
+thresholds,thresholds/R1_test/gaps.csv,original ZIP,parent|marker_A|marker_B|precision|delta_pp,72,14,1008,504,210,6,288,0.0,d92fec7b9efc7655902ddc4241ba4d52f8e31eb1127ff9094bebf99b0be961cc,True,PASS
+thresholds,thresholds/R1_test/predictor.csv,original ZIP,parent|marker_A|marker_B,6,11,66,48,0,0,18,0,585382b63f805d9fd85ae1785135aefd865b08f84c6ace29790e2857f2b60c84,True,PASS
+thresholds,thresholds/R1_test/transfer.csv,original ZIP,parent|marker_A|marker_B|precision|delta_pp|source,144,18,2592,1296,365,67,864,0.0,60a8200b257839ead07efdef700232158eea4536d0246754e441d547c141f0ae,True,PASS
+thresholds,thresholds/R1_train/gaps.csv,original ZIP,parent|marker_A|marker_B|precision|delta_pp,72,14,1008,504,210,6,288,0.0,f00702c9a0308d52dae1db895181a66fd6574e13bc536814a3580a7ffc4d491c,True,PASS
+thresholds,thresholds/R1_train/predictor.csv,original ZIP,parent|marker_A|marker_B,6,11,66,48,0,0,18,0,a06cc9ff143c0b34827acb56a35bdef99ab76c7563f1679af3590daa1a36b0b2,True,PASS
+thresholds,thresholds/R1_train/transfer.csv,original ZIP,parent|marker_A|marker_B|precision|delta_pp|source,144,18,2592,1296,384,48,864,0.0,855af7e525e2e3ea685d2cb752e9940a0aa04c57511bc670b4a5f2bbecadf405,True,PASS
+thresholds,thresholds/R1_validation/gaps.csv,original ZIP,parent|marker_A|marker_B|precision|delta_pp,72,14,1008,504,210,6,288,0.0,83ce0c2ec49db5812bfd389a5036b25fe300db59fc0734d046441e9b48fceec3,True,PASS
+thresholds,thresholds/R1_validation/predictor.csv,original ZIP,parent|marker_A|marker_B,6,11,66,48,0,0,18,0,a76f04dab58c6dee72ca47c0dcbb8e0ff8e975d83ab968f49b3222b9a2a61c47,True,PASS
+thresholds,thresholds/R1_validation/transfer.csv,original ZIP,parent|marker_A|marker_B|precision|delta_pp|source,144,18,2592,1296,374,58,864,0.0,5f7f883b6857e79e6baeb7bf47cc000733d2f6521d4f0e0258eba9d0da096d1d,True,PASS
+thresholds,thresholds/R2/gaps.csv,original ZIP,parent|marker_A|marker_B|precision|delta_pp,72,14,1008,504,204,12,288,0.0,b605408cbdd43c6389b943fa3f1d6a405c9865f8f1b4955471aebb5d4863b870,True,PASS
+thresholds,thresholds/R2/predictor.csv,original ZIP,parent|marker_A|marker_B,6,11,66,48,0,0,18,0,3eb170b46917c72e18e16905cdc9a6936d457cdff9a0e3906de6067119863c11,True,PASS
+thresholds,thresholds/R2/transfer.csv,original ZIP,parent|marker_A|marker_B|precision|delta_pp|source,144,18,2592,1296,380,52,864,0.0,99d705f31b586cec1ad2cced344a9424ba5cce71df744406a29c3856bc532616,True,PASS
+thresholds,thresholds/checks/consistency_checks.csv,original ZIP,group,5,20,100,61,10,4,25,0E-22,a636aa907af90e437f500140d1c2c70546bfb1ac464a492d613260259792840b,True,PASS
+thresholds,thresholds/checks/original_audit.csv,original ZIP,group|parent|marker_A|marker_B,30,27,810,420,270,0,120,0E-14,b3b30d8151b006d515147d49ddb5e75316dff356dafc8b253f507e42d983a445,True,PASS
+thresholds,thresholds/checks/zero_threshold_check.csv,original ZIP,group|parent|marker_A|marker_B,30,27,810,600,0,0,210,0,0e7d1603368a277142fc8f68702665a240f40dce06ab32d692f83ba7d3c32ace,True,PASS
+thresholds,thresholds/comparisons/gap_comparison.csv,original ZIP,group|parent|marker_A|marker_B|delta_pp,120,25,3000,2400,0,0,600,0,0a197d851572af4fc04789c214e5602cca4d88436d82d1c22df6b27d1d15bfad,True,PASS
+thresholds,thresholds/comparisons/gap_decisions.csv,review + original ZIP,group|parent|marker_A|marker_B|precision|delta_pp,360,23,8280,5040,1014,66,2160,0.0,cc91651bd73ad767365434be4be1234ab075a676c204f88f5f3c4410aa0bdef2,True,PASS
+thresholds,thresholds/comparisons/predictor_accounting.csv,original ZIP,group|parent|marker_A|marker_B,30,20,600,450,0,0,150,0,283fde570624b03ddfa910a1b2f6c85a3ded5fe72191c9dd6774e2100a7edc25,True,PASS
+thresholds,thresholds/comparisons/transfer_agreement.csv,review + original ZIP,group|parent|marker_A|marker_B|precision|delta_pp|source,720,22,15840,7200,2286,594,5760,0.0,9ab71117fad830ebda7694e3d7cffdf4618b93eb73ed763e91bb236f247cb0d5,True,PASS
+visits,visits/checks/cell_verification.csv,original ZIP,group|check,57,8,456,228,0,0,228,0,368e115d18b8ca13bc43d0278c51e87c093c2d59471dd0868ded71ad59842b24,True,PASS
+visits,visits/checks/cover_verification.csv,original ZIP,group,5,9,45,20,0,0,25,0,205553028f2f88a7d55319a080c37a149b5b29775baa37ed350066a9694fbbef,True,PASS
+visits,visits/checks/full_first_verification.csv,original ZIP,group,3,10,30,18,0,0,12,0,69c62e2c46049a75555daf8b7bfe05d41d8e68eb5ca2ffb127f3d049d1cce384,True,PASS
+visits,visits/influence/FORT_influence.csv,review + original ZIP,group|parent|marker_A|marker_B|precision|delta_pp|source|subset,144,47,6768,4176,678,618,1296,0.0,5c1ad6a9e7c731e0c7f3b8bb3a9704103498cee100fca408d6699f12e6513569,True,PASS
+visits,visits/influence/R1_test_influence.csv,review + original ZIP,group|parent|marker_A|marker_B|precision|delta_pp|source|subset,144,47,6768,4176,762,534,1296,0.0,8a0f73b80564dcb1a4f982f14f2a3cee9953f4891c9e4a6e5688a793ff305d4b,True,PASS
+visits,visits/influence/R1_train_influence.csv,review + original ZIP,group|parent|marker_A|marker_B|precision|delta_pp|source|subset,144,47,6768,4176,780,516,1296,0.0,46f6fce036beffe7a8951b0a76e44808c7180b2c85b784b9c7b6ba7d3b6d2487,True,PASS
+visits,visits/influence/R1_validation_influence.csv,review + original ZIP,group|parent|marker_A|marker_B|precision|delta_pp|source|subset,144,47,6768,4176,762,534,1296,0.0,3a4ca986f62a6f400ee3d327a7f93635186234c2e5b42e1f17204c93d7aaea42,True,PASS
+visits,visits/influence/R2_influence.csv,review + original ZIP,group|parent|marker_A|marker_B|precision|delta_pp|source|subset,144,47,6768,4176,816,480,1296,0.0,df1300b34480ed84153a7a395c78ed5977620fa80544cb4c1da45076bcaf6287,True,PASS
+visits,visits/qc/chronology.csv,original ZIP,group,3,16,48,42,0,0,6,0,0c62b57a290fd56e390af7f7e161e7f1718a79a5e76b1bf96d6e418f0e2832f4,True,PASS
+visits,visits/qc/cross_plot.csv,original ZIP,group|scope|instrument|parent|marker,112,12,1344,672,0,0,672,0,04278417dec078ed622bac88305de30635ec6c788aa4163d91d3a81873857c3b,True,PASS
+visits,visits/qc/first_gate_context.csv,original ZIP,group|instrument|parent|marker_A|marker_B,60,11,660,300,0,0,360,0,d6ccc8f36237f6c661e53f4bf1745b0dd35d80a2736d580e42074d20405eed5b,True,PASS
+visits,visits/qc/margin_qc_overlap.csv,original ZIP,group|analysis|parent|marker_A|marker_B|delta_pp|source,384,21,8064,5376,0,0,2688,0,f1095cf579903d33d4b7610402d89cc469c3d9cd4188315752e8f54b45ab3940,True,PASS
+visits,visits/qc/marker_differences.csv,original ZIP,group|scope,14,9,126,84,0,0,42,0,a50e13ddcc59826595e1cb9e4b21a5e9cb702f5a28720c8f7f7052bfe71a1780,True,PASS
+visits,visits/qc/qc_summary.csv,original ZIP,group|scope,14,24,336,294,0,0,42,0,9bef21d39bd53fc4255e94b225183b69eeb3d43d1e4931bb1ce7c7fad9b5b2d8,True,PASS
+visits,visits/qc/visit_gate_context.csv,review + original ZIP,group|instrument|parent|marker_A|marker_B,36,13,468,252,0,0,216,0,04fc61bf024c0fd114d2faf7bcf8eb63e383722554a3f5c0a181ae5469aeee83,True,PASS
+visits,visits/summary/decision_concentration.csv,original ZIP,group|parent|marker_A|marker_B|precision|delta_pp|source|subset,720,31,22320,14400,368,1072,6480,0.0,3a3c065002a23e584f9c0c3168d1b40ec7c1aa40d7badc3e7f472caa15cd69b9,True,PASS
+visits,visits/summary/lower_bound_support.csv,original ZIP,group|parent|marker_A|marker_B,30,12,360,210,0,0,150,0,be947649ee28bd8d312ec74b734f04830dba8edbe5f9400f90fa06b8a8b42317,True,PASS
+visits,visits/summary/opposing_pairs.csv,review + original ZIP,group|parent|marker_A|marker_B|precision|delta_pp,120,20,2400,1560,7,113,720,0.0,c35213925c289e17acbfe833d2d6b66c0617216f6ebf5b65403d762d8f2399bb,True,PASS
+visits,visits/summary/reversal_overlap.csv,original ZIP,group|parent|marker_A|marker_B|source,60,17,1020,557,0,43,420,0,9299c9f6a16a6a26a48ceb63dc37c0045797ed7ba455cbd24c744567ffde6bc4,True,PASS
+visits,visits/summary/shared_influence.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp|source|subset,4,31,124,80,6,2,36,0.0,7a626b18e21bc1ae5bc225230e39d4897d8409d9ccec4e1887bb790cf9fc6a81,True,PASS
+visits,visits/summary/visit_agreement.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp|source,144,25,3600,2016,326,250,1008,0.0,00d2fd9eea8f9cc543605a42ebe502e0eee70aa600663093b4d3648f4c90fe0c,True,PASS
+visits,visits/summary/visit_partitions.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp,72,28,2016,1656,0,0,360,0,cb2cc21f2df8a5a9332f009017026112fc5b2749dfcb7a917c3f9ad8c8d42ba1,True,PASS
+visits,visits/visits/R1_test/changes.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp,24,31,744,576,41,7,120,0.0,6052ade9b2e2931659d5a4e96c469dbf40148b801c8bc1a3241190228ceb01cc,True,PASS
+visits,visits/visits/R1_test/transfer.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp|source,48,17,816,384,51,45,336,0.0,e1dfbd1793340a752820936e475ee80e55b27bb5f6038ebab42f9bbb1a3ff786,True,PASS
+visits,visits/visits/R1_train/changes.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp,24,31,744,576,37,11,120,0.0,eb8d7c9d6e60045db1ffbae07e6ae4910ab08d1ec6f191ef1a9bc8e2c1ca4220,True,PASS
+visits,visits/visits/R1_train/transfer.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp|source,48,17,816,384,52,44,336,0.0,b8897b41e26b3b8e606b98c0ba18992e3277be5682fbc055b8f9a4938a1e283e,True,PASS
+visits,visits/visits/R1_validation/changes.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp,24,31,744,576,41,7,120,0.0,9a5acfe91229c592850da8788e90f6b8a53fd8fe9822da71a88792310c9513b4,True,PASS
+visits,visits/visits/R1_validation/transfer.csv,review + original ZIP,group|parent|marker_A|marker_B|delta_pp|source,48,17,816,384,60,36,336,0.0,a3d6ff92327cf5845eeb6354f2cb405a7f1d3cc8c816b6a75c2fa22692e1bcfb,True,PASS
