@@ -1,0 +1,11 @@
+{
+  "metadata": "F:/REPLACE/local/input",
+  "descriptor": "F:/REPLACE/local/gs_descriptor.bin",
+  "counts": {
+    "FORT": "F:/REPLACE/local/FORT/FORT_counts.csv",
+    "R1_train": "F:/REPLACE/local/R1/R1_train_counts.csv",
+    "R1_validation": "F:/REPLACE/local/R1/R1_validation_counts.csv",
+    "R1_test": "F:/REPLACE/local/R1/R1_test_counts.csv",
+    "R2": "F:/REPLACE/local/R2/R2_counts.csv"
+  }
+}

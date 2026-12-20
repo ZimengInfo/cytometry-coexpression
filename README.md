@@ -1,10 +1,16 @@
 # Cytometry coexpression
 
-This repository contains two studies of what separate marker measurements can establish about coexpression.
+Can a flow cytometry report tell us which donor had a higher phenotype frequency when the report omits that phenotype? The answer depends on which cells were measured together and which counts and gate definitions were saved.
+
+## Archived quadrant tables
+
+[Software 1.1.0](paired-coexpression/README.md) · [Worked example and methods](paired-coexpression/quadrant-tables/README.txt) · [Aggregate results](paired-coexpression/quadrant-tables/results/)
+
+For *Identifying donor differences in T-cell phenotype frequencies from archived flow cytometry quadrant tables*, use `paired-coexpression/quadrant-tables/`. The two tables must describe the same parent events within each acquisition. The software bounds the unreported count and tests whether both instruments support the same donor ordering. The three figures and eight supplementary tables can be generated from the bundled example and summaries.
 
 ## Paired instruments and repeat visits
 
-[Study guide](paired-coexpression/README.md) · [Reproduce figures and tables](paired-coexpression/cytometry-coexpression/REPRODUCIBILITY.md) · [Data and attribution](paired-coexpression/cytometry-coexpression/DATA_PROVENANCE.md)
+[Earlier study guide](paired-coexpression/README.md#earlier-study-of-donors-and-visits) · [Reproduce figures and tables](paired-coexpression/cytometry-coexpression/REPRODUCIBILITY.md) · [Data and attribution](paired-coexpression/cytometry-coexpression/DATA_PROVENANCE.md)
 
 The paired study asks when separate counts establish which specimen has the higher double-positive frequency and whether a minimum difference holds on both instruments. Its figures and tables can be generated from the bundled summaries and one synthetic example. Full reconstruction starts from published CD3-gated acquisitions. This study has its own software environments and [notices](paired-coexpression/THIRD_PARTY_NOTICES.md).
 
@@ -94,4 +100,4 @@ See [methods and limits](docs/methods_and_limits.md) and [reproduction status](d
 
 Associated manuscript: *Measurement-supported bounds and reference-assisted estimates for incomplete flow-cytometry panels*.
 
-The repository is being prepared for its first release. Software-contributor metadata, a versioned citation, and the project license remain to be finalized. No open-source license has yet been assigned. Third-party notices are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The incomplete-panel study has no separate release yet. Software-contributor metadata, a versioned citation, and the project license remain to be finalized. No open-source license has yet been assigned. Third-party notices are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

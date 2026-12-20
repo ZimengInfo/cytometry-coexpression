@@ -1,8 +1,16 @@
 cff-version: 1.2.0
 message: "Please cite this software and the original dataset."
-title: "Paired cytometry coexpression across donors and visits"
+title: "Paired cytometry coexpression from archived quadrant tables"
 type: software
-version: "1.0.0"
+version: "1.1.0"
+repository-code: "https://github.com/ZimengInfo/cytometry-coexpression"
+url: "https://doi.org/10.5281/zenodo.25420956"
+abstract: "Software for bounding unreported T-cell phenotype counts in two quadrant tables from the same parent events and comparing donors across paired instruments."
+keywords:
+  - flow cytometry
+  - coexpression
+  - partial identification
+  - contingency tables
 authors:
   - family-names: Hou
     given-names: Runlin

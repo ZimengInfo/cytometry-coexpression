@@ -5,3 +5,8 @@
 !/CITATION.cff
 !/THIRD_PARTY_NOTICES.md
 !/cytometry-coexpression/
+!/.gitattributes
+!/CHANGELOG.md
+!/MANIFEST.sha256
+!/render_quadrant_tables.py
+!/quadrant-tables/

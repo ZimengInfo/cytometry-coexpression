@@ -1,0 +1,18 @@
+# Keep local jobs, count files and event labels out of version control.
+/*
+!/.gitignore
+!/README.txt
+!/code/
+!/figures/
+!/results/
+/code/*
+!/code/*.py
+!/code/METHODS.md
+!/code/archive.example.json
+!/code/events.example.json
+/figures/*
+!/figures/*.py
+/results/*
+!/results/Cytometry_Stage3A_aggregates.zip
+!/results/Cytometry_Stage3B_aggregates.zip
+!/results/Cytometry_StageB_aggregates.zip

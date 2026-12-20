@@ -1,0 +1,3 @@
+# Preserve released file bytes on Windows as well as Unix.
+* -text
+*.zip binary
